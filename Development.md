@@ -1,31 +1,26 @@
 # Development
-To setup the server locally, setup dependencies then setup the server.
 
 ## Dependencies
-NodeJS, MongoDB, and Redis are required (for sessions and users) so make sure you install them before proceeding any further. If you would like to tweak the default parameters, you can do so my modifying `server.js`. 
+NodeJS runs the server-side of the app. MongoDB and Redis are used for storing users and sessions for authentication.
 
 ### Setting up databases
 Make sure you initialize both Redis and MongoDB before running. 
 
-#### For OS X
+#### OS X
 ```bash
 brew install mongodb
 brew install redis
 ```
-
-#### To start the databases
-
 To start the mongo database service, open a new terminal tab and run:
 ```bash
 mongod --config /usr/local/etc/mongod.conf
 ```
-
 To start the redis server, open a new terminal window and run:
 ```bash
 redis-server
 ```
 
-#### For other platforms
+#### Other platforms
 
 1. Refer to [Redis Quick Start](http://redis.io/topics/quickstart) to set up a Redis instance.
 2. Refer to [Install MongoDB](http://docs.mongodb.org/manual/installation/) to set up a MongoDB instance for your platform
