@@ -1,6 +1,5 @@
-# Developing building-blocks
+# Developing building-blocks locally
 
-# Local setup
 ## Install Dependencies
 Building blocks depends on [MongoDB](https://www.mongodb.org) and [Redis](http://redis.io) for storing user profiles and sessions (everything else is stored in [gists](http://gist.github.com))
 
@@ -22,7 +21,7 @@ redis-server
 ```
 
 ### Other
-Refer to [Redis Quick Start](http://redis.io/topics/quickstart) to set up a Redis instance.
+Refer to [Redis Quick Start](http://redis.io/topics/quickstart) to set up a Redis instance.  
 Refer to [Install MongoDB](http://docs.mongodb.org/manual/installation/) to set up a MongoDB instance for your platform
 
 ## Setup Project
