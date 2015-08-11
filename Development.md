@@ -53,15 +53,6 @@ npm run build
 
 #### 3. Copy secrets
 Building-blocks expects something in the secrets.json file.
-
-If you'd like to enable GitHub authentication (for saving and forking as a logged in user) you will need to: 
-
-1. [Register a GitHub application](https://github.com/settings/developers)  
-<img src="http://i.imgur.com/ZSA1fQb.png" width="400">
-2. Fill `secrets.json` with the client ID and secret key from GitHub  
-
-
-Run: 
 ```bash
 cp secrets.json-example secrets.json
 ```
@@ -76,3 +67,10 @@ Leave the server running, and now you can access [http://localhost:8889](http://
 
 Then take any bl.ock and replace the bl.ocks.org part with localhost:8889 like  
 [http://localhost:8889/syntagmatic/0d4f736796ab7b465020](http://localhost:8889/syntagmatic/0d4f736796ab7b465020)  
+
+## GitHub authentication
+If you'd like to enable GitHub authentication (for saving and forking as a logged in user) you will need to: 
+
+1. [Register a GitHub application](https://github.com/settings/developers)  
+<img src="http://i.imgur.com/ZSA1fQb.png" width="400">
+2. Fill `secrets.json` with the client ID and secret key from GitHub  
