@@ -1,5 +1,3 @@
-# Development
-
 ## Dependencies
 NodeJS runs the server-side of the app. MongoDB and Redis are used for storing users and sessions for authentication.
 
