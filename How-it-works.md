@@ -8,7 +8,7 @@ Building blocks follows the same guidelines as [bl.ocks.org](http://bl.ocks.org)
 * **thumbnail.png** - a thumbnail can be added if you already own the block in questions (i.e., you created or forked it while logged in)
 
 ## Extra Files 
-### (data, scripts and stylesheet)
+### data, scripts and stylesheets
 
 One can add any text-based file (the [GitHub API](https://developer.github.com/v3/gists/) doesn't accept binary files) to a block with the Add File button. These files are made available to the user in the iframe as relative urls, thus you can do:
 ```js
