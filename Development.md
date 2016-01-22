@@ -26,8 +26,8 @@ redis-server
 ## Project Setup and Running Server
 #### 1. Initial Setup
 ```bash
-git clone https://github.com/enjalot/building-blocks.git
-cd building-blocks/
+git clone https://github.com/enjalot/blockbuilder.git
+cd blockbuilder/
 npm install
 ```
 
@@ -46,7 +46,7 @@ npm run build
 ```
 
 #### 3. Copy secrets
-Building-blocks expects something in the secrets.json file.
+Blockbuilder expects something in the secrets.json file.
 ```bash
 cp secrets.json-example secrets.json
 ```
