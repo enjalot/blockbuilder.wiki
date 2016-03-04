@@ -17,6 +17,7 @@ To start the redis server, open a new terminal window and run:
 ```bash
 redis-server
 ```
+You can follow this [more detailed guide](https://medium.com/@petehouston/install-and-config-redis-on-mac-os-x-via-homebrew-eb8df9a4f298#.xlwvt8dzf) on Mac OS X.
 
 #### Other platforms
 
