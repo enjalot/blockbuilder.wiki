@@ -67,5 +67,5 @@ Then take any bl.ock and replace the bl.ocks.org part with localhost:8889 like
 If you'd like to enable GitHub authentication (for saving and forking as a logged in user) you will need to: 
 
 1. [Register a GitHub application](https://github.com/settings/developers)  
-<img src="http://i.imgur.com/ZSA1fQb.png" width="400">
+<img src="http://i.imgur.com/ZSA1fQb.png" width="400">  
 2. Fill `secrets.json` with the client ID and secret key from GitHub  
