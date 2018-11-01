@@ -141,6 +141,12 @@ generally, follow:
 - setup a CRONTAB to automatically renew your ssl cert, like this
   https://github.com/micahstubbs/screenshot-service/blob/master/dedicated-server/deploy/crontab
 
+```bash
+crontab -e
+```
+
+more reading about crontabs https://askubuntu.com/questions/2368/how-do-i-set-up-a-cron-job
+
 
 ```bash
 # enable the nginx config for your blockbuilder instance's domain
