@@ -57,7 +57,7 @@ you can also follow the instructions here https://redis.io/topics/quickstart
  redis-server
  ```
  
-## Instal MongoDB
+## Install MongoDB
 
 ```bash
 # Import the public key used by the package management system
@@ -76,6 +76,11 @@ sudo apt-get install -y mongodb-org
 you can also follow the instructions here https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 ## Start MongoD
 
+To start the mongo database service, open a new terminal tab and run:
+
+```bash
+mongod --config /usr/local/etc/mongod.conf
+```
  
 ## Test server
 
