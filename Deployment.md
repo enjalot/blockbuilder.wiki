@@ -138,6 +138,9 @@ generally, follow:
 - this answer for how to forward port 80 to port 8889 with nginx
   https://stackoverflow.com/questions/24861311/forwarding-port-80-to-8080-using-nginx
 
+- setup a CRONTAB to automatically renew your ssl cert, like this
+  https://github.com/micahstubbs/screenshot-service/blob/master/dedicated-server/deploy/crontab
+
 
 ```bash
 # enable the nginx config for your blockbuilder instance's domain
