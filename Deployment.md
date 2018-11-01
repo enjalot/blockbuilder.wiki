@@ -79,7 +79,14 @@ you can also follow the instructions here https://docs.mongodb.com/manual/tutori
 To start the MongoDB database service
 
 ```bash
-mongod
+sudo service mongod start
+
+# to verify that MongoDB has started successfully
+# inspect the logs
+sudo vim /var/log/mongodb/mongod.log
+
+# and look for the line 
+# [initandlisten] waiting for connections on port 27017
 ```
  
 ## Test server
