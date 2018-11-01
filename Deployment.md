@@ -129,9 +129,15 @@ sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8889
 sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 8443
 ```
 
-alternately, you can setup nginx
+## Networking with NGINX
+alternately, you can setup [nginx](https://en.wikipedia.org/wiki/Nginx)
 
-generally, follow this https://medium.com/@jasonrigden/how-to-host-a-static-website-with-nginx-8b2dd0c5b301 and this https://stackoverflow.com/questions/24861311/forwarding-port-80-to-8080-using-nginx
+generally, follow:  
+- this guide to setup nginx
+  https://medium.com/@jasonrigden/how-to-host-a-static-website-with-nginx-8b2dd0c5b301 
+- this answer for how to forward port 80 to port 8889 with nginx
+  https://stackoverflow.com/questions/24861311/forwarding-port-80-to-8080-using-nginx
+
 
 ```bash
 # enable the nginx config for your blockbuilder instance's domain
