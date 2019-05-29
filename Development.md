@@ -5,6 +5,33 @@ NodeJS runs the server-side of the app. MongoDB and Redis are used for storing u
 Make sure you initialize both Redis and MongoDB before running. 
 
 #### OS X
+
+##### Method 1: Using Docker 
+
+The simplest way to get started in `blockbuilder` is to use `docker`. To begin, install the app brew.
+
+```bash
+brew cask install docker
+# From Application launcher, open the Docker app after installation completes
+```
+
+Next, from within the `blockbuilder` directory, run the following command. Docker-compose will read from the `docker-compose` file to download and build the appropriate `mongodb` and `redis` images from Docker Hub registry. This may take a while, but it only needs to be done once. After downloading the images, docker will also launch the applications on the ports that blockbuilder expects.
+
+```bash
+# The -d flag runs the containers in detached mode, so that you can use the terminal for other things
+docker-compose up -d 
+```
+
+That's it, you're done! When you're done with your databases, run the following command to shut down your Docker network from within the `blockbuilder` directory.
+
+```bash
+docker-compose down 
+```
+
+You can now proceed to the "Running Server" portion of this guide. If you're not using Docker, read the next section for an alternate way to run the databases.
+
+##### Method 2: Using Homebrew Manually
+
 ```bash
 brew install mongodb
 brew install redis
