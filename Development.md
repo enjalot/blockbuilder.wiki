@@ -8,7 +8,7 @@ Make sure you initialize both Redis and MongoDB before running.
 
 ##### Method 1: Using Docker 
 
-The simplest way to get started in `blockbuilder` is to use `docker`. To begin, install the app brew.
+The simplest way to get started in `blockbuilder` is to use `docker`. To begin, install the app through Homebrew.
 
 ```bash
 brew cask install docker
