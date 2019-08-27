@@ -18,7 +18,9 @@ brew cask install docker
 Next, from within the `blockbuilder` directory, run the following command. Docker-compose will read from the `docker-compose` file to download and build the appropriate `mongodb` and `redis` images from Docker Hub registry. This may take a while, but it only needs to be done once. After downloading the images, docker will also launch the applications on the ports that blockbuilder expects.
 
 ```bash
-# The -d flag runs the containers in detached mode, so that you can use the terminal for other things
+# The -d flag runs the containers 
+# in detached mode, so that you can 
+# use the terminal for other things
 docker-compose up -d 
 ```
 
