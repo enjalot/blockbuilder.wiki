@@ -38,6 +38,8 @@ You can now proceed to the "Running Server" portion of this guide. If you're not
 brew install mongodb
 brew install redis
 ```
+More steps may be necessary to [install MongoDB on Mac OS X](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+
 To start the mongo database service, open a new terminal tab and run:
 ```bash
 mongod --config /usr/local/etc/mongod.conf
